@@ -10,7 +10,7 @@ Complete mapping of non-DTO ranges to their DTO slot suffix conventions.
 | `_dto` | 35 | Single inlined DTO object |
 | `_identifier` | 40 | Entity identifier string |
 | `_dtos` | 31 | Multiple inlined DTO objects |
-| `_curies` | 19 | Multiple curie references |
+| `_curies` | 18 | Multiple curie references |
 | `_identifiers` | 21 | Multiple entity identifiers |
 | `_ingest_set` | 62 | Ingest envelope array |
 | `_name` | varies | VocabularyTerm name string |
