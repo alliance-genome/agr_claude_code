@@ -2,7 +2,7 @@
 
 File inventory for `agr_curation_schema/model/schema/` with class, slot, and enum counts per file.
 
-**Total**: 29 files, 400 classes, 13 enums, ~14,461 lines
+**Total**: 29 files, 401 classes, 13 enums, ~14,503 lines
 
 | File | Classes | Slots | Enums | Domain |
 |------|--------:|------:|------:|--------|
@@ -19,7 +19,7 @@ File inventory for `agr_curation_schema/model/schema/` with class, slot, and enu
 | expression.yaml | 14 | 54 | 0 | Expression |
 | gene.yaml | 14 | 37 | 0 | Genes |
 | geneInteraction.yaml | 8 | 28 | 0 | Interactions |
-| highThroughputExpression.yaml | 15 | 39 | 3 | HTP expression |
+| highThroughputExpression.yaml | 16 | 39 | 3 | HTP expression |
 | homology.yaml | 4 | 14 | 0 | Orthology/Paralogy |
 | image.yaml | 4 | 16 | 0 | Images |
 | ingest.yaml | 1 | 65 | 0 | Data loading |
@@ -46,8 +46,8 @@ File inventory for `agr_curation_schema/model/schema/` with class, slot, and enu
 | bulk_load_status_enum | bulkload.yaml | 10 |
 | ontology_bulk_load_type_enum | bulkload.yaml | 14 |
 | strand_enum | core.yaml | 4 |
-| high_throughput_expression_assay_values | highThroughputExpression.yaml | 8 |
-| sample_type_values | highThroughputExpression.yaml | 8 |
+| high_throughput_expression_assay_values | highThroughputExpression.yaml | 11 |
+| sample_type_values | highThroughputExpression.yaml | 9 |
 | sequencing_format_values | highThroughputExpression.yaml | 2 |
 | mod_corpus_sort_source_enum | modCorpusAssociation.yaml | 4 |
 | pubmed_publication_status_enum | reference.yaml | 3 |
