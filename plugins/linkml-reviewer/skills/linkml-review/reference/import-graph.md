@@ -10,6 +10,7 @@ Mermaid diagram of all import relationships between schema files in `agr_curatio
 graph TD
   affectedGenomicModel --> allele
   affectedGenomicModel --> core
+  affectedGenomicModel --> reagent
   agent --> allianceMember
   agent --> core
   agent --> resourceDescriptor
