@@ -6,7 +6,7 @@ Complete mapping of non-DTO ranges to their DTO slot suffix conventions.
 
 | Suffix | Count | Purpose |
 |--------|------:|---------|
-| `_curie` | 56 | Ontology term or entity curie reference |
+| `_curie` | 57 | Ontology term or entity curie reference |
 | `_dto` | 35 | Single inlined DTO object |
 | `_identifier` | 40 | Entity identifier string |
 | `_dtos` | 31 | Multiple inlined DTO objects |

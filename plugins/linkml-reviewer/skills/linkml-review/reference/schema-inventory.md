@@ -2,13 +2,13 @@
 
 File inventory for `agr_curation_schema/model/schema/` with class, slot, and enum counts per file.
 
-**Total**: 29 files, 401 classes, 13 enums, ~14,508 lines
+**Total**: 29 files, 401 classes, 13 enums, ~14,528 lines
 
 | File | Classes | Slots | Enums | Domain |
 |------|--------:|------:|------:|--------|
 | affectedGenomicModel.yaml | 12 | 20 | 1 | AGMs |
 | agent.yaml | 6 | 9 | 0 | People/Orgs |
-| allele.yaml | 51 | 75 | 0 | Alleles |
+| allele.yaml | 51 | 77 | 0 | Alleles |
 | allianceMember.yaml | 1 | 1 | 0 | Alliance members |
 | allianceModel.yaml | 0 | 0 | 0 | Root aggregator |
 | biologicalEntitySet.yaml | 17 | 30 | 0 | Entity sets |
